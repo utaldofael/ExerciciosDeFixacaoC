@@ -17,13 +17,13 @@ void mostrarResultado(int resultado){
     printf("Seu numero e: ");
     switch (resultado) {
         case -1:
-            printf("Negativo");
+            printf("Negativo\n");
             break;
         case 0:
-            printf("Zero");
+            printf("Zero\n");
             break;
         case 1:
-            printf("Positivo");
+            printf("Positivo\n");
             break;
     };
 }
